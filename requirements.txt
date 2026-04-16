@@ -1,0 +1,6 @@
+python-telegram-bot
+requests
+flask
+gunicorn
+gspread
+google-auth
